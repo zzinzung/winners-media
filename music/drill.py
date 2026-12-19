@@ -47,6 +47,20 @@ P['fugue']=dict(title='소푸가 G단조 (바흐)',mel_prog=19,key=7,minor=True,
    mel=seq('G4:1 D5:1 Bb4:1.5 A4:.5 G4:.5 Bb4:.5 A4:.5 G4:.5 F#4:.5 A4:.5 D4:1 G4:.5 D4:.5 A4:.5 D4:.5 Bb4:.5 A4:.25 G4:.25 A4:.5 D4:.5 G4:2 r:2'),
    bass='G G D D G G D G'.split())
 
+P['joy']=dict(title='환희의 송가 (베토벤)',mel_prog=61,key=2,minor=False,
+   mel=seq('F#4:1 F#4:1 G4:1 A4:1 A4:1 G4:1 F#4:1 E4:1 D4:1 D4:1 E4:1 F#4:1 F#4:1.5 E4:.5 E4:2 '
+           'F#4:1 F#4:1 G4:1 A4:1 A4:1 G4:1 F#4:1 E4:1 D4:1 D4:1 E4:1 F#4:1 E4:1.5 D4:.5 D4:2'),
+   bass='D A D A D A D D'.split())
+P['jingle']=dict(title='징글벨 (캐럴)',mel_prog=9,key=0,minor=False,
+   mel=seq('E5:1 E5:1 E5:2 E5:1 E5:1 E5:2 E5:1 G5:1 C5:1.5 D5:.5 E5:4 F5:1 F5:1 F5:1.5 F5:.5 F5:1 E5:1 E5:1 E5:.5 E5:.5 E5:1 D5:1 D5:1 E5:1 D5:2 G5:2'),
+   bass='C C C C F C D G'.split())
+P['spring']=dict(title='사계 중 봄 (비발디)',mel_prog=40,key=4,minor=False,
+   mel=seq('G#5:.5 G#5:.5 G#5:.5 F#5:.25 E5:.25 B5:1.5 B5:.25 A5:.25 '*2+'G#5:.5 A5:.5 B5:.5 A5:.5 G#5:.5 F#5:.5 E5:1 E5:2 r:1.5 E5:.5'),
+   bass='E E E E E B E E'.split())
+P['canon']=dict(title='캐논 (파헬벨)',mel_prog=0,key=2,minor=False,
+   mel=seq('F#5:4 E5:4 D5:4 C#5:4 B4:4 A4:4 B4:4 C#5:4'),
+   bass='D A Bm F#m G D G A'.split())
+
 def build(key,DUR,out):
     S=P[key]; random.seed(key); TPB=480; ev=[]; BPM=142
     def add(t,m): ev.append((max(0,int(t*TPB)),m))

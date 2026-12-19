@@ -5,6 +5,8 @@ sys.argv=sys.argv_saved
 import os
 HARD=os.environ.get('HARD')=='1'
 SR=44100; G_O,G_D,G_B=(0.7,1.25,0.6) if HARD else (0.5,1.15,0.5); BPM=145 if HARD else 144; BEAT=60/BPM
+def rootn(bn): return NOTE[bn.rstrip('m')]
+def isminor(S,bn): return bn.endswith('m') or S.get('minor',True)
 def mtof(m): return 440*2**((m-69)/12)
 
 def orch_midi(S, total, start, path):
@@ -37,7 +39,7 @@ def orch_midi(S, total, start, path):
     while bar*4<total:
         s=bar*4
         bn=S['bass'][int(((s-start)%L)//slot)%nb] if s>=start else S['bass'][0]
-        base=48+((NOTE[bn]-48)%12); minor=[0,3,7]
+        base=48+((rootn(bn)-48)%12); minor=[0,3,7] if isminor(S,bn) else [0,4,7]
         for i in minor: note(2,base+i,s,4,52 if s>=start else 40)
         note(3,base-12,s,4,70)
         if HARD and s>=start and s<end:
@@ -119,12 +121,12 @@ def build(key,DUR,out):
             if bar%4==3:
                 for j in range(4): place(dr,Sn,s+3+j*.25,0.35+j*.15)
             if bar%8==7: place(dr,K,s+3.5,0.9)
-            bn=S['bass'][int(((s-start)%L)//slot)%nb]; m=24+NOTE[bn]
+            bn=S['bass'][int(((s-start)%L)//slot)%nb]; m=24+rootn(bn)
             if m<28: m+=12
             if bar%2==0: notes+= [(s,1.4,m,None),(s+1.5,.9,m,None),(s+2.5,1.4,m,None)]
             else: notes+= [(s,1.2,m,None),(s+1.25,.6,m+12,m),(s+1.75,.7,m,m+12),(s+2.5,.7,m,None),(s+3.25,.7,m+7,m)]
         elif outro and s<end+4:
-            bn=S['bass'][0]; m=24+NOTE[bn]; m+= 12 if m<28 else 0
+            bn=S['bass'][0]; m=24+rootn(bn); m+= 12 if m<28 else 0
             notes.append((s,3.5,m,None)); place(dr,K,s,0.9)
         bar+=1
     b8=render808(notes,N)
@@ -134,7 +136,7 @@ def build(key,DUR,out):
         i=int(st*BEAT*SR); n=min(int(.18*SR),N-i)
         if n>0: duck[i:i+n]=np.minimum(duck[i:i+n],0.6+0.4*np.linspace(0,1,n))
     orch=orch/(np.max(np.abs(orch))+1e-9)
-    mix=orch*duck[:,None]*G_O+np.stack([dr,dr],1)*G_D+np.stack([b8,b8],1)*G_B
+    mix=orch*duck[:,None]*G_O*(1.0 if S.get('minor',True) else 1.7)+np.stack([dr,dr],1)*G_D+np.stack([b8,b8],1)*G_B
     mix/=np.max(np.abs(mix))+1e-9
     tmp=key+'_mix.wav'
     subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ar',str(SR),'-ac','2','-i','-','-c:a','pcm_s16le',tmp],input=(mix*0.9).astype(np.float32).tobytes(),check=True)
