@@ -45,3 +45,12 @@
 | edm-rise.mp3 | 도약 (G장조) | 128 | 시세 상승, 좋은 소식 |
 
 다시 만들기: `python3 edm.py <hope|sunrise|rise> out.wav`
+
+## 서정 비트 (위너스 원곡, 약 42초)
+
+| 파일 | 곡 | BPM | 어울리는 콘텐츠 |
+|---|---|---|---|
+| lyric-yeoun.mp3 | 여운 (피아노) | 84 | 단지 풍경, 하루 마무리 |
+| lyric-golmok.mp3 | 골목 (일렉 피아노) | 78 | 옛 사진, 동네 변화 이야기 |
+
+다시 만들기: `python3 lyric.py <yeoun|golmok> <초> out.wav`
