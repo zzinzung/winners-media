@@ -37,6 +37,16 @@ P['funeral']=dict(title='장송행진곡 (쇼팽)',mel_prog=48,key=10,minor=True
    mel=seq('Bb4:2 Bb4:1.5 Bb4:.5 Bb4:2 Db5:1.5 C5:.5 C5:1.5 Bb4:.5 Bb4:1.5 A4:.5 Bb4:4'),
    bass='Bb Bb Bb Bb Bb F F Bb'.split())
 
+P['valkyrie']=dict(title='발퀴레의 기행 (바그너)',mel_prog=61,key=11,minor=True,
+   mel=seq('F#4:.25 B4:.75 F#4:.25 B4:.5 D5:2.25 B4:.25 D5:.75 B4:.25 D5:.5 F#5:2.25 D5:.25 F#5:.75 D5:.25 F#5:.5 A5:2.25 A4:.25 D5:.75 A4:.25 D5:.5 F#5:2.25'),
+   bass='B B D D F# F# D D'.split())
+P['diesirae']=dict(title='진노의 날 (그레고리오 성가)',mel_prog=52,key=2,minor=True,
+   mel=seq('F4:1 E4:1 F4:1 D4:1 E4:1 C4:1 D4:1 D4:1 F4:1 F4:1 G4:1 F4:1 E4:1 D4:1 C4:1 E4:.5 r:.5'),
+   bass='D D A A D D A D'.split())
+P['fugue']=dict(title='소푸가 G단조 (바흐)',mel_prog=19,key=7,minor=True,
+   mel=seq('G4:1 D5:1 Bb4:1.5 A4:.5 G4:.5 Bb4:.5 A4:.5 G4:.5 F#4:.5 A4:.5 D4:1 G4:.5 D4:.5 A4:.5 D4:.5 Bb4:.5 A4:.25 G4:.25 A4:.5 D4:.5 G4:2 r:2'),
+   bass='G G D D G G D G'.split())
+
 def build(key,DUR,out):
     S=P[key]; random.seed(key); TPB=480; ev=[]; BPM=142
     def add(t,m): ev.append((max(0,int(t*TPB)),m))

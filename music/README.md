@@ -14,3 +14,17 @@
 | club-drill-funeral.mp3 | 장송행진곡 (쇼팽) | 144 | 가장 어둡고 묵직함 |
 
 다른 길이가 필요하면: `python3 drill2.py <곡키> <초> out.wav` (곡키: fate, toccata, swan, elise, mountain, carmen, mozart40, funeral)
+
+## 하드 드릴 (145 BPM, 심장박동 인트로 + 찌그러진 808 + 금관 스탭)
+
+| 파일 | 곡 | 느낌 |
+|---|---|---|
+| hard-drill-valkyrie.mp3 | 발퀴레의 기행 (바그너) | 가장 웅장, 전투 장면 |
+| hard-drill-diesirae.mp3 | 진노의 날 (그레고리오 성가) | 합창, 불길함 |
+| hard-drill-fugue.mp3 | 소푸가 G단조 (바흐) | 오르간, 묵직하고 차가움 |
+| hard-drill-fate.mp3 | 운명 (베토벤) | 운명의 하드 버전 |
+
+하드 버전 길이 바꾸기: `HARD=1 python3 drill2.py <곡키> <초> out.wav` (곡키: valkyrie, diesirae, fugue, fate)
+
+## 용도
+위너스 릴스·쇼츠·클립 전체에 내용 분위기에 맞춰 골라 씀.

@@ -2,7 +2,9 @@ import sys, random, subprocess, numpy as np, mido
 sys.argv_saved=sys.argv; sys.argv=['x']
 from drill import P, NOTE
 sys.argv=sys.argv_saved
-SR=44100; G_O,G_D,G_B=0.5,1.15,0.5; BPM=144; BEAT=60/BPM
+import os
+HARD=os.environ.get('HARD')=='1'
+SR=44100; G_O,G_D,G_B=(0.7,1.25,0.6) if HARD else (0.5,1.15,0.5); BPM=145 if HARD else 144; BEAT=60/BPM
 def mtof(m): return 440*2**((m-69)/12)
 
 def orch_midi(S, total, start, path):
@@ -11,8 +13,8 @@ def orch_midi(S, total, start, path):
     def note(ch,p,b,d,v):
         add(b+random.randint(-3,3)/TPB,mido.Message('note_on',channel=ch,note=p,velocity=v)); add(b+d,mido.Message('note_off',channel=ch,note=p,velocity=0))
     lead=S['mel_prog']; lead2=49 if lead==48 else 48
-    for ch,p in [(0,lead),(1,lead2),(2,52),(3,42),(4,0)]: add(0,mido.Message('program_change',channel=ch,program=p))
-    for ch,v,r in [(0,108,70),(1,70,80),(2,62,100),(3,74,70),(4,60,60)]:
+    for ch,p in [(0,lead),(1,lead2),(2,52),(3,42),(4,0),(5,61)]: add(0,mido.Message('program_change',channel=ch,program=p))
+    for ch,v,r in [(0,108,70),(1,70,80),(2,62,100),(3,74,70),(4,60,60),(5,110,40)]:
         add(0,mido.Message('control_change',channel=ch,control=7,value=v)); add(0,mido.Message('control_change',channel=ch,control=91,value=r))
     L=sum(d for _,d in S['mel']); nb=len(S['bass']); slot=L/nb
     b=start; segs=[]
@@ -38,6 +40,9 @@ def orch_midi(S, total, start, path):
         base=48+((NOTE[bn]-48)%12); minor=[0,3,7]
         for i in minor: note(2,base+i,s,4,52 if s>=start else 40)
         note(3,base-12,s,4,70)
+        if HARD and s>=start and s<end:
+            for hb in (0,2.5):
+                for i in minor: note(5,base-12+i,s+hb,.35,118)
         bar+=1
     mid=mido.MidiFile(ticks_per_beat=TPB); tr=mido.MidiTrack(); mid.tracks.append(tr)
     tr.append(mido.MetaMessage('set_tempo',tempo=mido.bpm2tempo(BPM)))
@@ -77,9 +82,9 @@ def render808(notes,length):
         if gf is not None:
             g=int(.09*SR); f[:g]=mtof(gf)+(mtof(m)-mtof(gf))*np.linspace(0,1,g)[:min(g,n)] if g<=n else f[:g]
         ph=2*np.pi*np.cumsum(f)/SR
-        env=np.exp(-t*1.6)*np.minimum(1,t*400)
+        env=np.exp(-t*(1.0 if HARD else 1.6))*np.minimum(1,t*400)
         rel=np.ones(n); r=int(.03*SR); rel[-r:]=np.linspace(1,0,r)
-        out[i:i+n]+=np.tanh(2.6*np.sin(ph)*env)*rel*0.75
+        out[i:i+n]+=np.tanh((4.2 if HARD else 2.6)*np.sin(ph)*env)*rel*0.75
     return out
 
 def build(key,DUR,out):
@@ -104,6 +109,8 @@ def build(key,DUR,out):
                     place(dr,H,hb,1); place(dr,H,hb+.25,0.7)
                 else: place(dr,H,hb,1.0 if k%2==0 else 0.6)
             if bar%2==0 and drop: place(dr,OH,s+3.5,0.8)
+        if HARD and not drop:
+            for hb in (0,2): place(dr,K,s+hb,0.8); place(dr,K,s+hb+.3,0.55)
         if drop and not outro:
             place(dr,Sn,s+2,1.0)
             if bar%2==1: place(dr,Sn,s+3.75,0.55)
