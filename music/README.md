@@ -33,7 +33,4 @@
 
 | 파일 | 곡 | 어울리는 콘텐츠 |
 |---|---|---|
-| bright-drill-joy.mp3 | 환희의 송가 (베토벤) | 거래 완료, 축하, 좋은 소식 |
-| bright-drill-jingle.mp3 | 징글벨 (캐럴) | 크리스마스·연말 |
-| bright-drill-spring.mp3 | 사계 중 봄 (비발디) | 새해·봄 이사, 입주 |
 | bright-drill-canon.mp3 | 캐논 (파헬벨) | 감성, 단지 풍경, 감사 인사 |
