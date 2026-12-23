@@ -24,11 +24,11 @@
 | 영상 | 곡 | 구간(초) |
 |---|---|---|
 | 2026-12-22 재개발 동의율 | The Red Margin | 108~143 |
-| 2026-12-25 크리스마스 | Open Floor Plan | 48~74 |
+| 2026-12-25 크리스마스 | December Dividend | 48~74 |
 | 2026-12-28 달라지는 제도 | The Red Margin | 16~41 |
 | 2026-12-30 동대문구 1위 | Calculated Margin | 16~45 |
 | 2027-01-01 월세 vs 매수 | Open Floor Plan | 143~177 |
 | 2027-01-04 청량리 SKY-L65 | Calculated Margin | 80~113 |
 | 2026-12-24 SKY-L65 커튼 브이로그 | Floor to Ceiling | 32~73 |
 
-남은 구간: Open Floor Plan 0~30, 96~130 / Calculated Margin 48~78, 144~176 / The Red Margin 46~80, 136~168 / The Closing Bell, Before The Headlines, The View From Here, Sunlight on Glass, The Fiscal Horizon, The Glass Terrace, Capital View, December Dividend 전체 미사용 / Floor to Ceiling 0~30, 80~167
+남은 구간: Open Floor Plan 0~30, 48~74, 96~130 / Calculated Margin 48~78, 144~176 / The Red Margin 46~80, 136~168 / The Closing Bell, Before The Headlines, The View From Here, Sunlight on Glass, The Fiscal Horizon, The Glass Terrace, Capital View 전체 미사용 / December Dividend 0~47, 96~180 / Floor to Ceiling 0~30, 80~167
