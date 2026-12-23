@@ -15,6 +15,7 @@
 | my/sunlight-on-glass.mp3 | Sunlight on Glass (앨범: Professional Hours) | 2:58 | Lo-Fi Hip-Hop (잔잔한 곡) | 2026-12-23 저장. Gemini 유료로 제작 |
 | my/the-fiscal-horizon.mp3 | The Fiscal Horizon (앨범: Market Intelligence) | 2:53 | Cinematic Corporate Trap | 2026-12-23 저장. Gemini 유료로 제작 |
 | my/floor-to-ceiling.mp3 | Floor to Ceiling (앨범: Urban Equilibrium) | 2:47 | Deep House | 2026-12-23 저장. Gemini 유료로 제작 |
+| my/the-glass-terrace.mp3 | The Glass Terrace (앨범: Structural Clarity) | 2:56 | Ambient Downtempo (잔잔한 곡) | 2026-12-23 저장. Gemini 유료로 제작 |
 
 ## 사용 기록 (같은 구간 반복 방지: 곡마다 섹션 시작점이 겹치지 않게 사용)
 
@@ -28,4 +29,4 @@
 | 2027-01-04 청량리 SKY-L65 | Calculated Margin | 80~113 |
 | 2026-12-24 SKY-L65 커튼 브이로그 | Floor to Ceiling | 32~73 |
 
-남은 구간: Open Floor Plan 0~30, 96~130 / Calculated Margin 48~78, 144~176 / The Red Margin 46~80, 136~168 / The Closing Bell, Before The Headlines, The View From Here, Sunlight on Glass, The Fiscal Horizon 전체 미사용 / Floor to Ceiling 0~30, 80~167
+남은 구간: Open Floor Plan 0~30, 96~130 / Calculated Margin 48~78, 144~176 / The Red Margin 46~80, 136~168 / The Closing Bell, Before The Headlines, The View From Here, Sunlight on Glass, The Fiscal Horizon, The Glass Terrace 전체 미사용 / Floor to Ceiling 0~30, 80~167
