@@ -54,3 +54,9 @@
 | lyric-golmok.mp3 | 골목 (일렉 피아노) | 78 | 옛 사진, 동네 변화 이야기 |
 
 다시 만들기: `python3 lyric.py <yeoun|golmok> <초> out.wav`
+
+## 내 음원 (사용자가 직접 만든 곡) — music/my/
+
+| 파일 | 곡 | 길이 | 장르 | 메모 |
+|---|---|---|---|---|
+| my/open-floor-plan.mp3 | Open Floor Plan (앨범: Prime Opportunity) | 3:00 | Electronic Hip-Hop | 2026-12-23 저장. 원본은 영상 파일(1024×1024)에서 오디오만 추출. 회사 릴스에 쓰기 전 만든 도구의 상업적 이용 권리 확인 |
