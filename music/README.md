@@ -31,6 +31,22 @@
 | my/the-executive-mandate.mp3 | The Executive Mandate (앨범: Strategic Assets) | 2:53 | Modern Corporate Electronic (세련됨) | 2026-12-23 저장. Gemini 유료로 제작 |
 | my/iron-mandate.mp3 | Iron Mandate (앨범: Command Structure) | 2:58 | Industrial Cinematic Hip-Hop (묵직함) | 2026-12-23 저장. Gemini 유료로 제작 |
 | my/obsidian-velocity.mp3 | Obsidian Velocity (앨범: Kingdom of Concrete) | 2:55 | Dark Trap (묵직함) | 2026-12-23 저장. Gemini 유료로 제작 |
+| my/iron-teeth.mp3 | Iron Teeth (앨범: Heavy Gravity) | 2:59 | Dark Industrial Trap (묵직함) | 2026-12-23 저장. Gemini 유료로 제작 |
+
+## 분위기별 고르기 (26곡)
+
+| 분위기 | 곡 | 이런 영상에 |
+|---|---|---|
+| 밝음 | Before The Headlines, The View From Here, The Rising Margin | 좋은 소식, 동네 소개, 시세 상승 |
+| 따뜻함 | Morning in the Foyer, Sunday Morning Hearth, The Hearth's Stillness, Embers of a Quiet Night | 매물 투어, 가족 이야기, 감사 인사 |
+| 겨울·연말 | December Dividend, Winter by the Hearth | 크리스마스, 연말 결산, 새해 |
+| 경쾌함 | Open Floor Plan, Floor to Ceiling, Capital Flow | 매물 여러 개, 신축·고층, 한 주 요약 |
+| 잔잔함 | Sunlight on Glass, The Glass Terrace, Last Call for Two | 실내 전망, 빈집, 저녁 풍경 |
+| 세련됨 | Capital View, The Clear Ascent, Market Ascending, The Executive Mandate | 사무소 소개, 대장 단지, 상가·투자 상담 |
+| 힘 있음 | The Closing Bell | 신고가, 거래 완료 |
+| 묵직함 | Calculated Margin, The Fiscal Horizon, The Red Margin, Iron Mandate, Obsidian Velocity, Iron Teeth | 정책·규제·대책, 시세 뉴스 |
+
+규칙: 같은 곡을 다시 쓸 때는 아래 사용 기록의 남은 구간을 쓴다. 같은 주에 같은 곡은 피한다.
 
 ## 사용 기록 (같은 구간 반복 방지: 곡마다 섹션 시작점이 겹치지 않게 사용)
 
@@ -44,4 +60,4 @@
 | 2027-01-04 청량리 SKY-L65 | Calculated Margin | 80~113 |
 | 2026-12-24 SKY-L65 커튼 브이로그 | Floor to Ceiling | 32~73 |
 
-남은 구간: Open Floor Plan 0~30, 48~74, 96~130 / Calculated Margin 16~45, 48~78, 144~176 / The Red Margin 46~80, 136~168 / The Closing Bell, Before The Headlines, The View From Here, Sunlight on Glass, The Fiscal Horizon, The Glass Terrace, Capital View, Morning in the Foyer, Sunday Morning Hearth, The Hearth's Stillness, Last Call for Two, Embers of a Quiet Night, The Rising Margin, The Clear Ascent, Capital Flow, Market Ascending, The Executive Mandate, Iron Mandate, Obsidian Velocity 전체 미사용 / Winter by the Hearth 0~94, 125~179 / December Dividend 0~47, 96~180 / Floor to Ceiling 0~30, 80~167
+남은 구간: Open Floor Plan 0~30, 48~74, 96~130 / Calculated Margin 16~45, 48~78, 144~176 / The Red Margin 46~80, 136~168 / The Closing Bell, Before The Headlines, The View From Here, Sunlight on Glass, The Fiscal Horizon, The Glass Terrace, Capital View, Morning in the Foyer, Sunday Morning Hearth, The Hearth's Stillness, Last Call for Two, Embers of a Quiet Night, The Rising Margin, The Clear Ascent, Capital Flow, Market Ascending, The Executive Mandate, Iron Mandate, Obsidian Velocity, Iron Teeth 전체 미사용 / Winter by the Hearth 0~94, 125~179 / December Dividend 0~47, 96~180 / Floor to Ceiling 0~30, 80~167
