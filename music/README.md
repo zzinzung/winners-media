@@ -27,6 +27,7 @@
 | my/the-rising-margin.mp3 | The Rising Margin (앨범: Market Velocity) | 2:57 | Instrumental Electronic Pop (밝음·상승) | 2026-12-23 저장. Gemini 유료로 제작 |
 | my/the-clear-ascent.mp3 | The Clear Ascent (앨범: Strategic Horizons) | 2:53 | Corporate Electronic (세련됨·상승) | 2026-12-23 저장. Gemini 유료로 제작 |
 | my/capital-flow.mp3 | Capital Flow (앨범: The Bottom Line) | 2:53 | Tech House (경쾌함) | 2026-12-23 저장. Gemini 유료로 제작 |
+| my/market-ascending.mp3 | Market Ascending (앨범: Executive Suite) | 2:52 | Corporate Electronica (세련됨·상승) | 2026-12-23 저장. Gemini 유료로 제작 |
 
 ## 사용 기록 (같은 구간 반복 방지: 곡마다 섹션 시작점이 겹치지 않게 사용)
 
@@ -40,4 +41,4 @@
 | 2027-01-04 청량리 SKY-L65 | Calculated Margin | 80~113 |
 | 2026-12-24 SKY-L65 커튼 브이로그 | Floor to Ceiling | 32~73 |
 
-남은 구간: Open Floor Plan 0~30, 48~74, 96~130 / Calculated Margin 16~45, 48~78, 144~176 / The Red Margin 46~80, 136~168 / The Closing Bell, Before The Headlines, The View From Here, Sunlight on Glass, The Fiscal Horizon, The Glass Terrace, Capital View, Morning in the Foyer, Sunday Morning Hearth, The Hearth's Stillness, Last Call for Two, Embers of a Quiet Night, The Rising Margin, The Clear Ascent, Capital Flow 전체 미사용 / Winter by the Hearth 0~94, 125~179 / December Dividend 0~47, 96~180 / Floor to Ceiling 0~30, 80~167
+남은 구간: Open Floor Plan 0~30, 48~74, 96~130 / Calculated Margin 16~45, 48~78, 144~176 / The Red Margin 46~80, 136~168 / The Closing Bell, Before The Headlines, The View From Here, Sunlight on Glass, The Fiscal Horizon, The Glass Terrace, Capital View, Morning in the Foyer, Sunday Morning Hearth, The Hearth's Stillness, Last Call for Two, Embers of a Quiet Night, The Rising Margin, The Clear Ascent, Capital Flow, Market Ascending 전체 미사용 / Winter by the Hearth 0~94, 125~179 / December Dividend 0~47, 96~180 / Floor to Ceiling 0~30, 80~167
