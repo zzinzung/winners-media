@@ -12,6 +12,7 @@
 | my/the-closing-bell.mp3 | The Closing Bell (앨범: Capital Velocity) | 3:00 | Cinematic Synthwave | 2026-12-23 저장. Gemini 유료로 제작 |
 | my/before-the-headlines.mp3 | Before The Headlines (앨범: The Daily Standard) | 2:51 | Electronic Pop (밝은 곡) | 2026-12-23 저장. Gemini 유료로 제작 |
 | my/the-view-from-here.mp3 | The View From Here (앨범: Living Volumes) | 2:57 | Instrumental Pop (밝은 곡) | 2026-12-23 저장. Gemini 유료로 제작 |
+| my/sunlight-on-glass.mp3 | Sunlight on Glass (앨범: Professional Hours) | 2:58 | Lo-Fi Hip-Hop (잔잔한 곡) | 2026-12-23 저장. Gemini 유료로 제작 |
 
 ## 사용 기록 (같은 구간 반복 방지: 곡마다 섹션 시작점이 겹치지 않게 사용)
 
@@ -24,4 +25,4 @@
 | 2027-01-01 월세 vs 매수 | Open Floor Plan | 143~177 |
 | 2027-01-04 청량리 SKY-L65 | Calculated Margin | 80~113 |
 
-남은 구간: Open Floor Plan 0~30, 96~130 / Calculated Margin 48~78, 144~176 / The Red Margin 46~80, 136~168 / The Closing Bell, Before The Headlines, The View From Here 전체 미사용
+남은 구간: Open Floor Plan 0~30, 96~130 / Calculated Margin 48~78, 144~176 / The Red Margin 46~80, 136~168 / The Closing Bell, Before The Headlines, The View From Here, Sunlight on Glass 전체 미사용
