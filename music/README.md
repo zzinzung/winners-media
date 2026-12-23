@@ -58,6 +58,7 @@
 | 2026-12-30 동대문구 1위 | Winter by the Hearth | 95~124 |
 | 2027-01-01 월세 vs 매수 | Open Floor Plan | 143~177 |
 | 2027-01-04 청량리 SKY-L65 | Calculated Margin | 80~113 |
+| 2027-01-06 재개발 빌라 입주권 | The Executive Mandate | 16~49 |
 | 2026-12-24 SKY-L65 커튼 브이로그 | Floor to Ceiling | 32~73 |
 
-남은 구간: Open Floor Plan 0~30, 48~74, 96~130 / Calculated Margin 16~45, 48~78, 144~176 / The Red Margin 46~80, 136~168 / The Closing Bell, Before The Headlines, The View From Here, Sunlight on Glass, The Fiscal Horizon, The Glass Terrace, Capital View, Morning in the Foyer, Sunday Morning Hearth, The Hearth's Stillness, Last Call for Two, Embers of a Quiet Night, The Rising Margin, The Clear Ascent, Capital Flow, Market Ascending, The Executive Mandate, Iron Mandate, Obsidian Velocity, Iron Teeth 전체 미사용 / Winter by the Hearth 0~94, 125~179 / December Dividend 0~47, 96~180 / Floor to Ceiling 0~30, 80~167
+남은 구간: Open Floor Plan 0~30, 48~74, 96~130 / Calculated Margin 16~45, 48~78, 144~176 / The Red Margin 46~80, 136~168 / The Closing Bell, Before The Headlines, The View From Here, Sunlight on Glass, The Fiscal Horizon, The Glass Terrace, Capital View, Morning in the Foyer, Sunday Morning Hearth, The Hearth's Stillness, Last Call for Two, Embers of a Quiet Night, The Rising Margin, The Clear Ascent, Capital Flow, Market Ascending, Iron Mandate, Obsidian Velocity, Iron Teeth 전체 미사용 / Winter by the Hearth 0~94, 125~179 / December Dividend 0~47, 96~180 / The Executive Mandate 0~15, 50~173 / Floor to Ceiling 0~30, 80~167
