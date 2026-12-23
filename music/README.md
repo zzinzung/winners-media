@@ -26,5 +26,6 @@
 | 2026-12-30 동대문구 1위 | Calculated Margin | 16~45 |
 | 2027-01-01 월세 vs 매수 | Open Floor Plan | 143~177 |
 | 2027-01-04 청량리 SKY-L65 | Calculated Margin | 80~113 |
+| 2026-12-24 SKY-L65 커튼 브이로그 | Floor to Ceiling | 32~73 |
 
-남은 구간: Open Floor Plan 0~30, 96~130 / Calculated Margin 48~78, 144~176 / The Red Margin 46~80, 136~168 / The Closing Bell, Before The Headlines, The View From Here, Sunlight on Glass, The Fiscal Horizon, Floor to Ceiling 전체 미사용
+남은 구간: Open Floor Plan 0~30, 96~130 / Calculated Margin 48~78, 144~176 / The Red Margin 46~80, 136~168 / The Closing Bell, Before The Headlines, The View From Here, Sunlight on Glass, The Fiscal Horizon 전체 미사용 / Floor to Ceiling 0~30, 80~167
