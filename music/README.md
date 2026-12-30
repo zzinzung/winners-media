@@ -67,5 +67,6 @@
 | 2027-01-03 종부세 14억 알짜 한 채 | December Dividend | 96~117 |
 | 2027-01-13 서울 전세 절반이 10억 | Sunday Morning Hearth | 0~26 |
 | 2026-12-30 SKY-L65 오피스 27평 | Sunlight on Glass | 0~37 |
+| 2026-12-30 해링턴 창고 | The Glass Terrace | 0~34 |
 
 남은 구간: Open Floor Plan 0~30, 48~74, 96~130 / Calculated Margin 16~45, 48~78, 144~176 / The Red Margin 46~80, 136~168 / The Closing Bell, Before The Headlines, The View From Here, Sunlight on Glass, The Fiscal Horizon, The Glass Terrace, Capital View, Sunday Morning Hearth, The Hearth's Stillness, Last Call for Two, Embers of a Quiet Night, The Rising Margin, The Clear Ascent, Market Ascending, Iron Mandate, Obsidian Velocity, Iron Teeth 전체 미사용 / Winter by the Hearth 0~94, 125~179 / December Dividend 0~47, 96~180 / The Executive Mandate 0~15, 50~173 / Floor to Ceiling 0~30, 80~167 / Morning in the Foyer 0~42, 86~176 / Capital Flow 0~51, 76~171
